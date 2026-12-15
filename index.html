@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Музей странных изобретений</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;800&family=Exo+2:wght@400;600&family=Inter:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">Музей странных изобретений</div>
+  <nav role="tablist" aria-label="Разделы сайта">
+    <button class="tab" role="tab" data-t="home">Главная</button>
+    <button class="tab" role="tab" data-t="inv">Изобретения</button>
+    <button class="tab" role="tab" data-t="aut">Изобретатели</button>
+    <button class="tab" role="tab" data-t="time">Хронология</button>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="heroGrid">
+      <img src="images/statue.png" alt="Статуя в цветных солнцезащитных очках">
+      <div>
+        <h1><span>Самые странные</span><span>изобретения</span><span>человека</span></h1>
+        <p class="lead">От бомбы с летучими мышами до камня в коробке за 4 доллара. Всё это существовало на самом деле.</p>
+        <button class="go" data-go="inv"><span>СМОТРЕТЬ ИЗОБРЕТЕНИЯ</span></button>
+      </div>
+    </div>
+    <div class="big">
+      <h3>Случайное изобретение</h3>
+      <p id="rnd">Нажми кнопку, и музей выберет изобретение за тебя.</p>
+      <button class="go" id="rndBtn"><span>ПОКАЗАТЬ ЕЩЁ ОДНО</span></button>
+    </div>
+    <div class="facts">
+      <div><h3 id="factInv"></h3><p>От XVIII века до наших дней.</p></div>
+      <div><h3 id="factAut"></h3><p>Врачи, учёные, портные, художники и предприниматели.</p></div>
+      <div><h3>Все факты из источников</h3><p>Список источников есть внизу страницы.</p></div>
+    </div>
+    <h2>Зачем люди изобретают странное</h2>
+    <p class="lead">Одни решали настоящую проблему, например защиту кур от драк. Другие решали выдуманную, как «гигиеничный» поцелуй. Третьи просто проверяли, где проходит граница между гениальностью, безумием и маркетингом. Некоторые «странные» идеи потом оказались полезными, а некоторые так и остались шуткой.</p>
+    <h2>Шнобелевская премия</h2>
+    <p class="lead">Ig Nobel вручают за исследования, от которых сначала смеются, а потом задумываются. Это хороший ориентир, если хочется найти ещё больше курьёзов.</p>
+  </section>
+
+  <section id="inv">
+    <h2>Изобретения</h2>
+    <p class="lead">Выбери эпоху, чтобы отфильтровать список. Шкала показывает, насколько странной нам кажется идея.</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="invGrid"></div>
+  </section>
+
+  <section id="aut">
+    <h2>Изобретатели</h2>
+    <p class="lead">Люди, которым пришла в голову странная идея и хватило упорства довести её до дела.</p>
+    <div class="grid" id="autGrid"></div>
+  </section>
+
+  <section id="time">
+    <h2>Хронология</h2>
+    <ul class="tl" id="tl"></ul>
+  </section>
+</main>
+<footer>
+  <p><b>Источники:</b> hi-tech.mail.ru, ngs.ru, msk1.ru, techinsider.ru, lifehacker.ru, BBC Science Focus, History Tools, The Marginalian.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
